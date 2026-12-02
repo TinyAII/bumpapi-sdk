@@ -1,0 +1,48 @@
+{
+  "_note": "真实线上响应。signature 是 ECDSA 随机 k 签名，这份可以永久用于验签测试。",
+  "request": {
+    "app_key": "app_f277c8bf64719705b43b7ac0",
+    "current_version": "1.0.0",
+    "platform": ""
+  },
+  "response": {
+    "has_update": true,
+    "latest_version": "1.0.3",
+    "release_notes": "修复启动崩溃",
+    "force_update": false,
+    "publish_time": "2026-12-02",
+    "platform": "windows-arm64",
+    "download_url": "https://example.com/c.exe",
+    "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "channel": "stable",
+    "assets": [
+      {
+        "platform": "windows-arm64",
+        "url": "https://example.com/c.exe",
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      {
+        "platform": "macos-arm64",
+        "url": "https://example.com/b.dmg",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      {
+        "platform": "linux-x64",
+        "url": "https://example.com/d.AppImage",
+        "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    ],
+    "current_version": "1.0.0",
+    "app_key": "app_f277c8bf64719705b43b7ac0",
+    "signature": "KTEaS0EWaiqk3BXLvmM4x36Id6hAur9Guv++D/lnzYDvdAPNnO/twtlflN5/mNQgwzkmWqn4hmqm19Gykr+vmw==",
+    "signature_alg": "ecdsa-p256-sha256-v1",
+    "key_id": "195f3d19"
+  },
+  "pubkey": {
+    "alg": "ecdsa-p256-sha256-v1",
+    "key_id": "195f3d19",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEZkABFuBFGkc/O9Q7HpUsjIzp9ybz\npyqHjqd5dhdcT6Cq8j7/6p/nunbRGIJMAeRfR4nVGJhjCp/7ZiiE6R4Nkg==\n-----END PUBLIC KEY-----\n",
+    "public_key_format": "spki-pem"
+  },
+  "expected_payload": "v1\napp_key=app_f277c8bf64719705b43b7ac0\ncurrent_version=1.0.0\nlatest_version=1.0.3\nrelease_notes_sha256=f722b3b3676e759f5dfd586d4568f89e7fd336e58f86e9e8d99111b71a7134a4\nforce_update=false\npublish_time=2026-12-02\nplatform=windows-arm64\ndownload_url=https://example.com/c.exe\nsha256=cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\nchannel=stable\nassets=linux-x64|https://example.com/d.AppImage|dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd;macos-arm64|https://example.com/b.dmg|bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb;windows-arm64|https://example.com/c.exe|cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+}

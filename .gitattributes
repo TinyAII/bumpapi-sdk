@@ -1,0 +1,2 @@
+# 统一 LF：payload 是逐字节比对的，文件被转成 CRLF 会让断言在 Windows 上失败。
+* text=auto eol=lf
