@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version: '1.22'
-      - run: cd sdk/go && go vet ./... && go test -count=1 -v ./...
+      - run: cd go && go vet ./... && go test -count=1 -v ./...
 
   csharp:
     runs-on: ubuntu-latest
@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '8.0.x'
-      - run: cd sdk/csharp && dotnet test BumpApi.Tests/BumpApi.Tests.csproj --verbosity normal
+      - run: cd csharp && dotnet test BumpApi.Tests/BumpApi.Tests.csproj --verbosity normal
 
   javascript:
     runs-on: ubuntu-latest
@@ -33,14 +33,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: cd sdk/javascript && node --test
+      - run: cd javascript && node --test
 
   rust:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
-      - run: cd sdk/rust && cargo test --verbose
+      - run: cd rust && cargo test --verbose
 
   # 四种语言都通过后，再确认它们对同一份 fixture 算出的 payload 完全一致。
   # 这是「各语言实现互相一致」的最终判据。
@@ -53,4 +53,4 @@ jobs:
         with:
           node-version: '20'
       - name: 比较四种语言算出的 payload
-        run: cd sdk/javascript && node check-payload.mjs
+        run: cd javascript && node check-payload.mjs
