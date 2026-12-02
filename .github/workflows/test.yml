@@ -2,11 +2,10 @@ name: test
 
 on:
   push:
-    paths:
-      - 'sdk/**'
   pull_request:
-    paths:
-      - 'sdk/**'
+  # 手动触发：通过 API 创建的 commit 不会触发 push 事件，
+  # 没有这个入口就跑不了第一次 CI。
+  workflow_dispatch:
 
 jobs:
   go:
